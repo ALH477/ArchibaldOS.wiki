@@ -1,1 +1,2 @@
-![](https://blog.demod.ltd/content/images/size/w960/2025/04/image_28.jpg)
+
+![](https://blog.demod.ltd/content/images/2025/04/demodred-1.png)
