@@ -1,5 +1,7 @@
 # ArchibaldOS Wiki
 
+https://blog.demod.ltd/content/images/size/w960/2025/04/image_28.jpg
+
 ## Overview
 ArchibaldOS is a specialized operating system focused on professional audio processing and low-latency performance. The system is primarily written in Nix (72%) and Shell (28%), making it highly configurable and reproducible.
 
