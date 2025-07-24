@@ -1,0 +1,1 @@
+![](https://blog.demod.ltd/content/images/size/w960/2025/04/image_28.jpg)
